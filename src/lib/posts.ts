@@ -7,12 +7,12 @@ export async function getPosts(): Promise<Post[]> {
   return posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 }
 
-// Same URL shape Blogger used: /2026/12/post-slug.html  (keeps your Google rankings)
+// URL: /2026/12/post-slug  (old Blogger links ending in .html are redirected here automatically)
 export function postUrl(p: Post) {
   const d = p.data.date;
   const y = d.getUTCFullYear();
   const m = String(d.getUTCMonth() + 1).padStart(2, '0');
-  return `/${y}/${m}/${p.id}.html`;
+  return `/${y}/${m}/${p.id}`;
 }
 
 export const slugify = (s: string) =>
