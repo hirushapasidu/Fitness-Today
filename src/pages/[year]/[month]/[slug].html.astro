@@ -1,0 +1,28 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { render } from 'astro:content';
+import { getPosts, fmt, slugify } from '../../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({
+    params: {
+      year: String(post.data.date.getUTCFullYear()),
+      month: String(post.data.date.getUTCMonth() + 1).padStart(2, '0'),
+      slug: post.id,
+    },
+    props: { post },
+  }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+<Base title={`${post.data.title} | Fitness Today`} description={post.data.description}>
+  <article class="article">
+    <a class="tag" href={`/category/${slugify(post.data.category)}`}>{post.data.category}</a>
+    <h1>{post.data.title}</h1>
+    <div class="meta">{fmt(post.data.date)}</div>
+    <div class="prose"><Content /></div>
+    <p class="note" style="margin-top:40px">Not medical advice. Check with your doctor before starting a new exercise program.</p>
+  </article>
+</Base>

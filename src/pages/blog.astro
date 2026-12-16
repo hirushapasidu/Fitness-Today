@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import { getPosts } from '../lib/posts';
+const posts = await getPosts();
+---
+<Base title="All Articles | Fitness Today">
+  <main class="w sec" style="border:0">
+    <div class="sh"><h2>All articles</h2></div>
+    <div class="grid g3">{posts.map((p) => <PostCard post={p} />)}</div>
+  </main>
+</Base>

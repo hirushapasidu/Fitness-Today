@@ -1,0 +1,81 @@
+<div class="tools" id="calc">
+  <h2 style="font-size:30px">Know your numbers</h2>
+  <div class="tabs">
+    <button class="on" data-t="tdee">Calories (TDEE)</button>
+    <button data-t="macro">Macros</button>
+    <button data-t="water">Hydration</button>
+    <button data-t="hr">Heart rate zones</button>
+  </div>
+
+  <div class="panel on" id="tdee">
+    <div class="f">
+      <label>Age<input id="a" type="number" value="30" /></label>
+      <label>Weight (lb)<input id="w" type="number" value="150" /></label>
+      <label>Height (in)<input id="h" type="number" value="65" /></label>
+      <label>Activity
+        <select id="act">
+          <option value="1.2">Mostly sitting</option>
+          <option value="1.375" selected>Light (1–3 days)</option>
+          <option value="1.55">Moderate (3–5 days)</option>
+          <option value="1.725">Very active</option>
+        </select>
+      </label>
+    </div>
+    <div class="res" id="r1"></div>
+  </div>
+
+  <div class="panel" id="macro">
+    <div class="f"><label>Goal
+      <select id="goal">
+        <option value="0.8">Lose fat (−20%)</option>
+        <option value="1" selected>Maintain</option>
+        <option value="1.1">Build muscle (+10%)</option>
+      </select></label></div>
+    <div class="res" id="r2"></div>
+    <p class="note">Uses the values from the Calories tab. Split: 30% protein, 40% carbs, 30% fat.</p>
+  </div>
+
+  <div class="panel" id="water">
+    <div class="f"><label>Workout minutes per day<input id="wm" type="number" value="30" /></label></div>
+    <div class="res" id="r3"></div>
+    <p class="note">Uses the weight from the Calories tab.</p>
+  </div>
+
+  <div class="panel" id="hr">
+    <div class="res" id="r4"></div>
+    <p class="note">Uses the age from the Calories tab. Max heart rate ≈ 220 − age.</p>
+  </div>
+
+  <p class="note" style="margin-top:14px">Estimates only, not medical advice.</p>
+</div>
+
+<script>
+  const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+  const num = (id: string) => +$(id).value || 0;
+
+  function calc() {
+    const kg = num('w') * 0.4536, cm = num('h') * 2.54, age = num('a');
+    const t = Math.round((10 * kg + 6.25 * cm - 5 * age - 161) * num('act'));
+    $('r1').innerHTML = `<b>${t.toLocaleString()} kcal</b><p>Estimated daily calories to maintain your weight.</p>`;
+
+    const c = Math.round(t * num('goal'));
+    $('r2').innerHTML = `<b>${c.toLocaleString()} kcal</b><p>Protein ${Math.round(c * .3 / 4)}g · Carbs ${Math.round(c * .4 / 4)}g · Fat ${Math.round(c * .3 / 9)}g</p>`;
+
+    const oz = Math.round(num('w') * 0.5 + num('wm') / 30 * 12);
+    $('r3').innerHTML = `<b>${oz} oz</b><p>About ${(oz * 0.0296).toFixed(1)} liters of water per day.</p>`;
+
+    const max = 220 - age;
+    const z = (a: number, b: number) => `${Math.round(max * a)}–${Math.round(max * b)} bpm`;
+    $('r4').innerHTML = `<b>${max} bpm max</b><p>Zone 2 (easy): ${z(.6,.7)}<br>Zone 3 (moderate): ${z(.7,.8)}<br>Zone 4 (hard): ${z(.8,.9)}<br>Zone 5 (max effort): ${z(.9,1)}</p>`;
+  }
+
+  document.querySelectorAll<HTMLButtonElement>('#calc .tabs button').forEach((b) =>
+    b.addEventListener('click', () => {
+      document.querySelectorAll('#calc .tabs button, #calc .panel').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on');
+      document.getElementById(b.dataset.t!)!.classList.add('on');
+    })
+  );
+  document.querySelectorAll('#calc input, #calc select').forEach((e) => e.addEventListener('input', calc));
+  calc();
+</script>

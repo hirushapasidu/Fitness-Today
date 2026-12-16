@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Calculators from '../components/Calculators.astro';
+import PostCard from '../components/PostCard.astro';
+import { getPosts, postUrl, slugify } from '../lib/posts';
+
+const posts = await getPosts();
+const featured = posts.find((p) => p.data.featured) ?? posts[0];
+const latest = posts.filter((p) => p !== featured).slice(0, 3);
+const cats = [...new Set(posts.map((p) => p.data.category))];
+---
+<Base title="Fitness Today – Home Workouts, Nutrition & Free Tools for Women">
+  <main class="w">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Home workouts · Nutrition · Free tools</div>
+        <h1>Strong, simple fitness for real life.</h1>
+        <p>Beginner-friendly workouts and nutrition guides for women, plus free calculators to know your numbers. No gym needed.</p>
+        <a class="btn" href="/blog">Start reading</a><a class="btn o" href="#tools">Try the tools</a>
+      </div>
+      <div class="img" style="min-height:300px">Hero photo goes here</div>
+    </section>
+
+    {featured && (
+      <section class="sec feat">
+        <div class="img" style="min-height:300px">Featured photo</div>
+        <div>
+          <div class="tag">Featured · {featured.data.category}</div>
+          <h2 style="font-size:32px;margin:8px 0 12px">{featured.data.title}</h2>
+          <p style="color:var(--mute)">{featured.data.description}</p>
+          <a class="btn" href={postUrl(featured)}>Read article</a>
+        </div>
+      </section>
+    )}
+
+    <section class="sec">
+      <div class="sh"><h2>Latest articles</h2><a href="/blog">View all</a></div>
+      <div class="grid g3">{latest.map((p) => <PostCard post={p} />)}</div>
+    </section>
+
+    <section class="sec" id="tools"><Calculators /></section>
+
+    <section class="sec">
+      <div class="sh"><h2>Browse topics</h2></div>
+      <div class="cats">{cats.map((c) => <a href={`/category/${slugify(c)}`}>{c}</a>)}</div>
+    </section>
+  </main>
+</Base>

@@ -1,0 +1,41 @@
+---
+import '../styles/global.css';
+interface Props { title: string; description?: string }
+const { title, description = 'Beginner-friendly home workouts, simple nutrition guides and free fitness calculators for women.' } = Astro.props;
+const path = Astro.url.pathname;
+const clean = path.endsWith('.html.html') ? path.slice(0, -5) : path.replace(/\.html$/, '').replace(/\/index$/, '/');
+const canonical = new URL(clean || '/', Astro.site);
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header><div class="w nav">
+    <a class="logo" href="/">Fitness<span>Today</span></a>
+    <nav>
+      <a href="/blog">Articles</a>
+      <a href="/category/full-body-workouts">Workouts</a>
+      <a href="/category/nutrition">Nutrition</a>
+      <a href="/tools">Free Tools</a>
+      <a href="https://www.pinterest.com/fitnesstodayonline/">Pinterest</a>
+    </nav>
+  </div></header>
+  <slot />
+  <footer><div class="w fl">
+    <span>© {new Date().getFullYear()} Fitness Today Online. For informational purposes only, not medical advice.</span>
+    <span><a href="https://www.pinterest.com/fitnesstodayonline/">Pinterest</a></span>
+  </div></footer>
+</body>
+</html>
