@@ -27,7 +27,6 @@ const canonical = new URL(clean || '/', Astro.site);
     <nav>
       <a href="/blog">Articles</a>
       <a href="/category/full-body-workouts">Workouts</a>
-      <a href="/category/nutrition">Nutrition</a>
       <a href="/tools">Free Tools</a>
       <a href="https://www.pinterest.com/fitnesstodayonline/">Pinterest</a>
     </nav>
@@ -35,7 +34,7 @@ const canonical = new URL(clean || '/', Astro.site);
   <slot />
   <footer><div class="w fl">
     <span>© {new Date().getFullYear()} Fitness Today Online. For informational purposes only, not medical advice.</span>
-    <span><a href="https://www.pinterest.com/fitnesstodayonline/">Pinterest</a></span>
+    <span class="flinks"><a href="/p/about-us">About</a> · <a href="/p/contact-us">Contact</a> · <a href="/p/disclaimer">Disclaimer</a> · <a href="/p/privacy-policy">Privacy</a> · <a href="/p/terms-conditions">Terms</a> · <a href="https://www.pinterest.com/fitnesstodayonline/">Pinterest</a></span>
   </div></footer>
 </body>
 </html>
