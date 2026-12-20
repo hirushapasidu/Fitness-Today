@@ -3,6 +3,7 @@ title: "Neck Strain From Lifting Weights: Causes and Recovery"
 description: "Neck strain from lifting weights? Learn the main causes, key red flags, and a 4-phase active recovery plan to lift safely again."
 date: 2026-11-25
 category: "Stretching"
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-4nUGphVCSM0FoZL_KGON4IODPnHBxGkfjnWHvTn2_C6oe8a0M81F6GmSgsFGyKi5SEObKGSLLf_QaOAoDWnWKxnlWt0Vq1RGyf7O9mP7qX01mAw26JwGClA6rKW30wMZ7ivUq0R3oTs-rKTDyKF1Favgi8tVCBSnp-gFwFvBQVwbKIGSFXAj83BGrF4t/w800/Gemini_Generated_Image_cx4ybycx4ybycx4y.jpg"
 ---
 
 ![Neck Strain From Lifting Weights: Causes and Recovery](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-4nUGphVCSM0FoZL_KGON4IODPnHBxGkfjnWHvTn2_C6oe8a0M81F6GmSgsFGyKi5SEObKGSLLf_QaOAoDWnWKxnlWt0Vq1RGyf7O9mP7qX01mAw26JwGClA6rKW30wMZ7ivUq0R3oTs-rKTDyKF1Favgi8tVCBSnp-gFwFvBQVwbKIGSFXAj83BGrF4t/w640-h350/Gemini_Generated_Image_cx4ybycx4ybycx4y.jpg)  

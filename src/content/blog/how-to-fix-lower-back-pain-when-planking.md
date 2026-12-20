@@ -3,6 +3,7 @@ title: "How to Fix Lower Back Pain When Planking"
 description: "Fix lower back pain when planking with 4 form tweaks, 8-10s holds, incline regressions, and a 4-week core plan. Rebuild pain-free strength."
 date: 2026-12-01
 category: "Stretching"
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVS_7I3sDTphkRyPWtYFFo19GPXIuUIb4uGDfwkIGqA-JgMxpTtjl_4un-7N8JarCpEy2Wy6Pr1khimfb-Xy63wJA9nbhLtvAyINBpy5B0-SIdtkEjMCCKi5_KkTNXB1qvyAWtE7846XonbpSA5bfKefgzRSkFed72_EW9GYkrBLc6zDRXxu673GxK7lzh/w800/Gemini_Generated_Image_ijb5boijb5boijb5.jpg"
 ---
 
 ![Side-profile view of proper forearm plank form with elbows stacked under shoulders and a neutral spine](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVS_7I3sDTphkRyPWtYFFo19GPXIuUIb4uGDfwkIGqA-JgMxpTtjl_4un-7N8JarCpEy2Wy6Pr1khimfb-Xy63wJA9nbhLtvAyINBpy5B0-SIdtkEjMCCKi5_KkTNXB1qvyAWtE7846XonbpSA5bfKefgzRSkFed72_EW9GYkrBLc6zDRXxu673GxK7lzh/w640-h358/Gemini_Generated_Image_ijb5boijb5boijb5.jpg)

@@ -3,6 +3,7 @@ title: "How to Manage Shoulder Pain During Front and Lateral Raises"
 description: "Learn how to manage shoulder pain during front and lateral raises with form fixes, cable and side-lying swaps, and a 4-phase rehab roadmap."
 date: 2026-11-30
 category: "Full Body Workouts"
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMHVo194kSWxL0MTQnQbJPdgtA7IRQa5Gl6NCSSlDN0JFjDaUDu59LjMINF_e1mknJg-tKXGW5tQksNlqpPVZATqhQPTv6j3dt2SjowenXaJXH96qwGGVM7_-L0etN2D9S06HqtP9u9FVF31Zu-a3opK9FuABwdUDeQ8SBI2kXAS0lEuaJnxLv2T_UOgeg/w800/Gemini_Generated_Image_1w0wzp1w0wzp1w0w.jpg"
 ---
 
 ![How to Manage Shoulder Pain During Front and Lateral Raises](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMHVo194kSWxL0MTQnQbJPdgtA7IRQa5Gl6NCSSlDN0JFjDaUDu59LjMINF_e1mknJg-tKXGW5tQksNlqpPVZATqhQPTv6j3dt2SjowenXaJXH96qwGGVM7_-L0etN2D9S06HqtP9u9FVF31Zu-a3opK9FuABwdUDeQ8SBI2kXAS0lEuaJnxLv2T_UOgeg/w640-h358/Gemini_Generated_Image_1w0wzp1w0wzp1w0w.jpg)

@@ -7,6 +7,7 @@ import { getPosts, postUrl, slugify } from '../lib/posts';
 const posts = await getPosts();
 const featured = posts.find((p) => p.data.featured) ?? posts[0];
 const latest = posts.filter((p) => p !== featured).slice(0, 3);
+const heroImg = posts.find((p) => p !== featured && p.data.image)?.data.image;
 const cats = [...new Set(posts.map((p) => p.data.category))];
 ---
 <Base title="Fitness Today – Home Workouts, Nutrition & Free Tools for Women">
@@ -18,12 +19,12 @@ const cats = [...new Set(posts.map((p) => p.data.category))];
         <p>Beginner-friendly workouts and nutrition guides for women, plus free calculators to know your numbers. No gym needed.</p>
         <a class="btn" href="/blog">Start reading</a><a class="btn o" href="#tools">Try the tools</a>
       </div>
-      <div class="img" style="min-height:300px">Hero photo goes here</div>
+      <div class="img" style="min-height:300px">{heroImg ? <img src={heroImg} alt="Women's home workout" /> : ''}</div>
     </section>
 
     {featured && (
       <section class="sec feat">
-        <div class="img" style="min-height:300px">Featured photo</div>
+        <div class="img" style="min-height:300px">{featured.data.image ? <img src={featured.data.image} alt={featured.data.title} /> : ''}</div>
         <div>
           <div class="tag">Featured · {featured.data.category}</div>
           <h2 style="font-size:32px;margin:8px 0 12px">{featured.data.title}</h2>

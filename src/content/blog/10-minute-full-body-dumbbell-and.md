@@ -3,6 +3,7 @@ title: "10-Minute Full-Body Dumbbell And Kettlebell Circuit For Women"
 description: "Triger strength & fitness with this 10-minute full-body dumbbell & kettlebell circuit for women. Quick, effective, and perfect for home spaces."
 date: 2026-11-29
 category: "Full Body Workouts"
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifGaBc3xGAH5Ow3hgC4nv6sIVcjQQ-Bc-3WchITpENHvt1BSQ3k-vZdMFP8ma8jdELnPMUAQrUFyqGCPUkOJeTwwWvBIRu0QQhjhGLdgadow1CKvcDPHi9gOv7VphWgJgQMr6UKWl3PSl8tM5XR8Sd_6FtmRI4Me7kze02XWxUDDX6FQOR6J9aXN_aen60/w800/Gemini_Generated_Image_k2zajlk2zajlk2za.jpg"
 ---
 
 ![10-Minute Full-Body Dumbbell And Kettlebell Circuit For Women](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifGaBc3xGAH5Ow3hgC4nv6sIVcjQQ-Bc-3WchITpENHvt1BSQ3k-vZdMFP8ma8jdELnPMUAQrUFyqGCPUkOJeTwwWvBIRu0QQhjhGLdgadow1CKvcDPHi9gOv7VphWgJgQMr6UKWl3PSl8tM5XR8Sd_6FtmRI4Me7kze02XWxUDDX6FQOR6J9aXN_aen60/w640-h358/Gemini_Generated_Image_k2zajlk2zajlk2za.jpg)

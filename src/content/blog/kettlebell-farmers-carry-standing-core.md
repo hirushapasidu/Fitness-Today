@@ -3,6 +3,7 @@ title: "Kettlebell Farmer's Carry: Standing Core Stability for Women"
 description: "Build standing core stability with the kettlebell farmer's carry. Learn proper form, weights, mistakes to avoid, and variations for women."
 date: 2026-11-25
 category: "Full Body Workouts"
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguVq_xO1VvXnlSimKwyI7SOftiHgvYONwKM1i5nSec05ZUzQ9KnWSJLJoCoMFchCTFw-xBnQZdx268aVON3VDdXRQnNwM-zeVcuIuXUTC5oXzPzVVr5Lt7dIZu727gV4qxZW3bAOBk_MNpGU3uyrIf90ql55-bOQ9lWDxXRtqxDIzvli3qR1CzBKEOjS9r/w800/Gemini_Generated_Image_r7duxcr7duxcr7du.jpg"
 ---
 
 ![Kettlebell Farmer's Carry: Standing Core Stability for Women](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguVq_xO1VvXnlSimKwyI7SOftiHgvYONwKM1i5nSec05ZUzQ9KnWSJLJoCoMFchCTFw-xBnQZdx268aVON3VDdXRQnNwM-zeVcuIuXUTC5oXzPzVVr5Lt7dIZu727gV4qxZW3bAOBk_MNpGU3uyrIf90ql55-bOQ9lWDxXRtqxDIzvli3qR1CzBKEOjS9r/w640-h358/Gemini_Generated_Image_r7duxcr7duxcr7du.jpg)

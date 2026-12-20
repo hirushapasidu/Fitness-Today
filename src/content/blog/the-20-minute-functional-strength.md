@@ -3,6 +3,7 @@ title: "The 20-Minute \"Functional Strength\" Routine for Busy Women: A No-Equip
 description: "Build functional strength and protect bone density in just 20 minutes. This no-equipment home circuit is designed for busy women."
 date: 2026-03-19
 category: "Full Body Workouts"
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuapJ_wnClbTbD6qchW9x2RrFzAPHWtbmbFW0RRf59emNoi5w1iLacn1kbTbe_1v3W7y1oHKQ_wLsHeiCIixSoDwRvLdnYewf2FGNAG15qtiKdX86riJGh93iPM7Aja-st7cH2q1BGin-XoeaQ5Zm4S9Eav0EcSrtXS4ceWqGrUAdNowf-Gh79hfiQsFRK/w800/Untitled%20design%20(15).png"
 ---
 
 ![The 20-Minute "Functional Strength" Routine for Busy Women: A No-Equipment Guide for Everyday Mobility](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuapJ_wnClbTbD6qchW9x2RrFzAPHWtbmbFW0RRf59emNoi5w1iLacn1kbTbe_1v3W7y1oHKQ_wLsHeiCIixSoDwRvLdnYewf2FGNAG15qtiKdX86riJGh93iPM7Aja-st7cH2q1BGin-XoeaQ5Zm4S9Eav0EcSrtXS4ceWqGrUAdNowf-Gh79hfiQsFRK/w640-h360/Untitled%20design%20(15).png)

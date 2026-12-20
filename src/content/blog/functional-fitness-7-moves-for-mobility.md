@@ -3,6 +3,7 @@ title: "Functional Fitness: 7 Moves for Mobility"
 description: "Improve your mobility and joint health with these 7 functional fitness moves designed for women 30+."
 date: 2026-03-22
 category: "Full Body Workouts"
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhV6_07dGrGrvBZJncZTGn7YRP8rkEYiv_yJPCR0nAC7gF7DtXF-vOrOyU5CnU8pRyk22nY37lb5W_GbPwKFwx3RSO_YjGedFczzRPlcOcyWLYynplmkRv7VwUSvhQpMvexBwcKHvHhNdKhrHkKDbHrbKzXHtA0_ot4w-P9rWpmlcQieUj-yv_bHA6O_pDk/w800/Untitled%20design%20(24).png"
 ---
 
 ![Functional Fitness: 7 Moves for Mobility](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhV6_07dGrGrvBZJncZTGn7YRP8rkEYiv_yJPCR0nAC7gF7DtXF-vOrOyU5CnU8pRyk22nY37lb5W_GbPwKFwx3RSO_YjGedFczzRPlcOcyWLYynplmkRv7VwUSvhQpMvexBwcKHvHhNdKhrHkKDbHrbKzXHtA0_ot4w-P9rWpmlcQieUj-yv_bHA6O_pDk/w640-h360/Untitled%20design%20(24).png)  
