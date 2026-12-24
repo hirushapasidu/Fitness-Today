@@ -5,7 +5,7 @@ title: "Contact Us"
 
 ## Contact us for **FITNESS TODAY**
 
-Welcome to **FITNESS TODAY**, We’re always eager to hear from you. Whether you want to share feedback, ask questions, or simply say hello, we’re here and ready to listen. At **https://fitnesstodayjournel.blogspot.com/**our thoughts and suggestions help us grow, improve, and deliver a better experience.
+Welcome to **FITNESS TODAY**, We’re always eager to hear from you. Whether you want to share feedback, ask questions, or simply say hello, we’re here and ready to listen. At **https://fitness-today-online.netlify.app**our thoughts and suggestions help us grow, improve, and deliver a better experience.
 
 **You can contact us for any of the following:**
 
