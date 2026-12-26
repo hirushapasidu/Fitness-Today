@@ -1,3 +1,10 @@
+---
+title: "How to Do Bulgarian Split Squats Without Knee Pain"
+description: "Learn how to do Bulgarian split squats without knee pain. Fix front or back knee aches with 5 setup tweaks and a 5-stage progression plan."
+date: 2026-12-26
+category: "Glute and Leg"
+image: "image1"
+---
 # How to Do Bulgarian Split Squats Without Knee Pain
 
 ![][image1]
